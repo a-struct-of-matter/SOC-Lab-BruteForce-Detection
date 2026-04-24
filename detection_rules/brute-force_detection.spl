@@ -1,0 +1,5 @@
+index=main EventCode=4625 LogonType=10
+| bin _time span=1m
+| stats count by _time, Source_Network_Address
+| where count > 10
+
